@@ -10,8 +10,10 @@
 // Hello, Ana!
 // DONE!
 
-import { greet } from "./greet";
-import shout from "greet.js";
+import  greet  from "./greet.js";
+import {shout} from "./greet.js";
 
 console.log(greet("Ana"));
 console.log(shout("done"));
+
+

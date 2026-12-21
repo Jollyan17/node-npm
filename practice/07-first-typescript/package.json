@@ -1,5 +1,8 @@
 {
   "name": "ts-demo",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
 }

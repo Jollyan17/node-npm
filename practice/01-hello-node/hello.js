@@ -8,6 +8,9 @@
 //
 // Expected result:
 // node hello.js Ana  ->  Hello, Ana!
-// node hello.js  ->  Hello, stranger!
+// node hello.js  ->  Hello, stranger!// three.js lodar.js prettier 
+// three.js, lodar.js, prettier 
+// your code 
+const username = process.argv[2] || "stranger";
+console.log("Hello, " + username + "!");
 
-// your code

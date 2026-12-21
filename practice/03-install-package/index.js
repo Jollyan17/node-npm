@@ -12,3 +12,8 @@
 // 31.12.2026
 
 // your code
+import dayjs from "dayjs";
+const date=dayjs('2026-12-21');
+console.log(date.format('DD.MM.YYYY'));
+console.log(date.add(10, 'day').format('DD.MM.YYYY'));
+

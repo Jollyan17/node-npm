@@ -10,10 +10,10 @@
 // 20
 // Ana, Max, Lee
 
-const scores: number[] = [10, "20", 30];
-const names: string[] = ["Ana", "Max", 7];
+const scores: number[] = [10, 20, 30];
+const names: string[] = ["Ana", "Max", "Lee"];
 
-function average(list) {
+function average(list: number[]) {
   let sum = 0;
 
   for (const value of list) {
@@ -25,3 +25,5 @@ function average(list) {
 
 console.log(average(scores));
 console.log(names.join(", "));
+
+

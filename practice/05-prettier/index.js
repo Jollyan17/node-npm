@@ -10,7 +10,13 @@
 // The file is tidy
 // node index.js  ->  Ana is an adult
 
-const users=[{name:'Ana',age:25},{name:'Max',age:17}]
-function adults( list ){return list.filter(u=>u.age>=18)}
-      for (const user of adults(users)){
-console.log(user.name+' is an adult')}
+const users = [
+  { name: "Ana", age: 25 },
+  { name: "Max", age: 17 },
+];
+function adults(list) {
+  return list.filter((u) => u.age >= 18);
+}
+for (const user of adults(users)) {
+  console.log(user.name + " is an adult");
+}

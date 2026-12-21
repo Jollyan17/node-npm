@@ -3,10 +3,11 @@
 //
 // - Open the Terminal in this folder. Run: npm init -y
 // - Open package.json. Change "description" to "My first Node app".
-// - In "scripts", add a script named "start" with the value "node index.js".
-// - Run: npm start. Do not change index.js.
+// - In "scripts", add a script named "start" with the value "node index.js". //in package.json file //in script// "start": "node index.js"
+// - Run: npm start. Do not change index.js.  //in terminal --> node .\index.js
 //
 // Expected result:
 // npm start  ->  App is running
+
 
 console.log("App is running");

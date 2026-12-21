@@ -12,11 +12,19 @@
 
 // Write the type User here.
 
+type User = {
+  name: string;
+  age: number;
+  nickname?: string; 
+};
+
 const users: User[] = [
   { name: "Ana", age: 25, nickname: "An" },
   { name: "Max", age: 17 },
 ];
 
 for (const user of users) {
-  console.log(user.nmae + " (" + user.age + ")");
+  console.log(user.name + " (" + user.age + ")");
 }
+
+

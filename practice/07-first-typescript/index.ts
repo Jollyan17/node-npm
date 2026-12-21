@@ -6,6 +6,10 @@
 // - Fix index.ts: give name a type, and send a number to double.
 // - Run npx tsc again. It makes the file index.js. Run: node index.js
 // - Open index.js and compare it with index.ts. Where are the types?
+
+//They were removed in index.js, because JavaScript does not understand them.
+//  TypeScript only uses them to find errors before you run the code.
+
 //
 // Expected result:
 // npx tsc  ->  no output
@@ -15,9 +19,9 @@ function double(value: number): number {
   return value * 2;
 }
 
-function greet(name) {
+function greet(name: string) {
   return "Hello, " + name;
 }
 
-console.log(double("21"));
+console.log(double(21));
 console.log(greet("Ana"));

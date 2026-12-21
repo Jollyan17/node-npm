@@ -1,5 +1,11 @@
 {
   "name": "format-demo",
   "private": true,
-  "type": "module"
+  "type": "module",
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  },
+  "scripts": {
+    "format": "prettier --write ."
+  }
 }

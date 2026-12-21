@@ -1,4 +1,5 @@
 {
   "name": "fix-imports",
-  "private": true
+  "private": true,
+  "type": "module"
 }

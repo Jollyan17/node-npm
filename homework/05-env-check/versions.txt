@@ -12,4 +12,6 @@
 # versions.png is in the folder
 
 paste the result of node -v here
+v26.15.1
 paste the result of npm -v here
+11.21.3
